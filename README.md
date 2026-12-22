@@ -1,4 +1,4 @@
-<!-- Quote Updated: December 21, 2026 at 04:52 AM UTC -->
+<!-- Quote Updated: December 22, 2026 at 06:07 AM UTC -->
 
 <div align="center">
   <img src="assets/banners/header-banner.svg" width="100%" alt="Rayyan Ahmed - Founding AI Engineer building production AI systems from scratch" />
@@ -266,7 +266,7 @@ Joined as the company's founding AI engineer and started the AI function from sc
 ## Daily Inspiration
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true&quote=Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it%2C%20it%27s%20bad.&author=Cory%20House" alt="Dev Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true&quote=The%20best%20way%20to%20predict%20the%20future%20is%20to%20invent%20it.&author=Alan%20Kay" alt="Dev Quote"/>
 </div>
 
 ## Connect
@@ -290,7 +290,7 @@ Joined as the company's founding AI engineer and started the AI function from sc
 </p>
 
 <!-- Dynamic Content - Auto-updated via GitHub Actions -->
-<!-- Last Updated: December 21, 2026 at 04:52 AM UTC -->
+<!-- Last Updated: December 22, 2026 at 06:07 AM UTC -->
 
 <div align="center">
   <sub>Production AI, practical automation, and measurable delivery.</sub>
